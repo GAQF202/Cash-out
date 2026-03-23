@@ -24,3 +24,9 @@ Thumbs.db
 
 # Env
 .env
+
+node_modules/
+dist/
+.angular/
+coverage/
+Backend/**/target/
