@@ -15,11 +15,14 @@ public class Transaction {
     @Column(name = "transaction_date", nullable = false)
     private LocalDateTime transactionDate;
 
-    @Column(nullable = false, length = 50)
-    private String phoneNumber;
+    @Column(name = "identifier_1", nullable = false, length = 50)
+    private String identifier1;
 
-    @Column(nullable = false, length = 20)
-    private String documentNumber;
+    @Column(name = "identifier_2", nullable = false, length = 50)
+    private String identifier2;
+
+    @Column(name = "identifier_3", length = 50)
+    private String identifier3;
 
     @Column(nullable = false, precision = 12, scale = 2)
     private BigDecimal amount;
@@ -45,20 +48,28 @@ public class Transaction {
         this.transactionDate = transactionDate;
     }
 
-    public String getPhoneNumber() {
-        return phoneNumber;
+    public String getIdentifier1() {
+        return identifier1;
     }
 
-    public void setPhoneNumber(String phoneNumber) {
-        this.phoneNumber = phoneNumber;
+    public void setIdentifier1(String identifier1) {
+        this.identifier1 = identifier1;
     }
 
-    public String getDocumentNumber() {
-        return documentNumber;
+    public String getIdentifier2() {
+        return identifier2;
     }
 
-    public void setDocumentNumber(String documentNumber) {
-        this.documentNumber = documentNumber;
+    public void setIdentifier2(String identifier2) {
+        this.identifier2 = identifier2;
+    }
+
+    public String getIdentifier3() {
+        return identifier3;
+    }
+
+    public void setIdentifier3(String identifier3) {
+        this.identifier3 = identifier3;
     }
 
     public BigDecimal getAmount() {
